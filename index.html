@@ -483,6 +483,37 @@ body{background:var(--navy-dark) url("data:image/svg+xml,%3Csvg xmlns='http://ww
 #dg-lb .dg-x{position:absolute;top:16px;inset-inline-end:18px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(242,219,123,.5);background:rgba(8,12,24,.75);color:var(--gold-pale);font-size:18px;cursor:pointer}
 @media(max-width:560px){#dg-lb .dg-nav{width:42px;height:42px;font-size:20px}}
 </style>
+<style>
+/* تصميمات: مجموعات */
+.dg-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 auto 30px;max-width:900px;padding:0 10px}
+.dg-chips a{color:var(--gold-pale);border:1px solid rgba(242,219,123,.4);border-radius:999px;padding:6px 16px;font-size:13.5px;text-decoration:none;background:rgba(8,12,24,.5);transition:.25s}
+.dg-chips a:hover{background:rgba(200,160,80,.22)}
+.dg-group{max-width:1080px;margin:0 auto 40px;scroll-margin-top:90px}
+.dg-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 auto 16px;max-width:1080px;padding:0 2vw 10px;border-bottom:1px solid rgba(200,160,80,.3)}
+.dg-head h3,.dg-bt h3{font-family:'Katibeh',serif;font-weight:400;font-size:24px;color:var(--gold-pale);line-height:1.15}
+.dg-head p,.dg-bt p{color:var(--muted);font-size:13px;margin-top:0}
+.dg-head::before{content:"✦";color:var(--gold);font-size:12px;opacity:.8}
+.dg-title{text-align:center;margin:0 auto 18px}.dg-title p{color:var(--muted);font-size:14px;margin-top:6px}
+.dg-title h2{font-family:'Katibeh',serif;font-weight:400;font-size:54px;line-height:1.1;background:linear-gradient(160deg,var(--gold-pale) 15%,var(--gold) 55%,var(--gold-deep) 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dg-brand{display:flex;align-items:center;justify-content:center;gap:22px;margin:0 auto 18px;max-width:1040px;padding:16px 24px;justify-content:flex-start;border-radius:20px;border:1px solid rgba(242,219,123,.5);background:radial-gradient(ellipse at 20% 50%,rgba(200,160,80,.16),transparent 60%),linear-gradient(160deg,#0F2347,#0A1730 70%);box-shadow:0 18px 44px rgba(0,0,0,.45),inset 0 0 0 5px rgba(6,13,29,.6),inset 0 0 0 6px rgba(200,160,80,.28)}
+.dg-logo{flex:0 0 auto;width:120px;height:120px;border-radius:50%;padding:7px;background:linear-gradient(160deg,#F2DB7B,#C8A050 55%,#8A6A30);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.dg-logo img{display:block;width:100%;height:100%;object-fit:contain;border-radius:50%}
+.dg-bt .dg-k{font-size:12px;letter-spacing:.12em;color:var(--gold);opacity:.9}
+.dg-bt h3{font-size:32px}.dg-bt p{font-size:14px;margin-top:2px}
+@media(max-width:640px){.dg-brand{flex-direction:row;gap:14px;padding:14px 14px;text-align:start;justify-content:flex-start}.dg-logo{width:96px;height:96px}.dg-bt h3{font-size:28px}.dg-title h2{font-size:44px}}
+.dg-masonry{columns:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:20px;align-items:flex-start;max-width:1080px;margin:0 auto 20px;padding:0 2vw}
+.dg-masonry .dg-item{margin:0}
+.dg-masonry.c3 .dg-item{width:calc((100% - 40px)/3)}
+.dg-masonry.c2{max-width:760px}
+.dg-masonry.c2 .dg-item,.dg-masonry.c2w .dg-item{width:calc((100% - 20px)/2)}
+.dg-masonry.c1w .dg-item{width:100%}
+@media(max-width:1000px){.dg-masonry.c3 .dg-item{width:calc((100% - 20px)/2)}}
+@media(max-width:560px){.dg-masonry{gap:12px;padding:0 8px}.dg-masonry.c3 .dg-item,.dg-masonry.c2 .dg-item,.dg-masonry.c2w .dg-item{width:calc((100% - 12px)/2)}}
+.dg-item .cap{opacity:0;transition:opacity .3s}
+.dg-item:hover .cap,.dg-item:focus-visible .cap{opacity:1}
+@media(hover:none){.dg-item .cap{display:none}}
+#dg-cap{position:absolute;bottom:18px;inset-inline:0;text-align:center;color:var(--gold-pale);font-size:14px;pointer-events:none;text-shadow:0 2px 8px #000}
+</style>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
@@ -629,16 +660,75 @@ body{background:var(--navy-dark) url("data:image/svg+xml,%3Csvg xmlns='http://ww
   <div class="reel-wrap"><div class="swiper reel-swiper" dir="ltr"><div class="swiper-wrapper"><div class="swiper-slide"><div class="phone"><div class="screen"><iframe data-src="https://drive.google.com/file/d/1oyJusSrmphXslAnCpoGNk0ynx-19bI8s/preview" title="بيت السعادة" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div></div></div><div class="swiper-slide"><div class="phone"><div class="screen"><iframe data-src="https://drive.google.com/file/d/1oUQjm1t2WXI-ppwryTag4-mkrGfUC_u_/preview" title="جربها — رمضان" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div></div></div><div class="swiper-slide"><div class="phone"><div class="screen"><iframe data-src="https://drive.google.com/file/d/1e8YWihDTl_GnGtLXNDjpDK6zZ4jVIpTf/preview" title="جربها — نسخة قصيرة" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div></div></div><div class="swiper-slide"><div class="phone"><div class="screen"><iframe data-src="https://drive.google.com/file/d/1b2ajqrc32ugLz2K11M-LqOW1MAkWyrlR/preview" title="جربها — إعلان كامل" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div></div></div></div><div class="swiper-pagination"></div><button class="swiper-button-prev" aria-label="السابق"></button><button class="swiper-button-next" aria-label="التالي"></button></div><div class="reel-info"><div class="tag ri-g"></div><h4 class="ri-t"></h4><p class="ri-d"></p></div></div>
   </div>
 </div><div class="tabpanel" id="t-apps" role="tabpanel" hidden><div class="sub">تطبيقات بالـ AI</div><div class="car"><button class="nav prev" aria-label="السابق">›</button><div class="vp"><div class="track"><!-- EDITABLE: تطبيق مذكرتي (مؤقت). غيّر الصورة mk.jpg والوصف والرابط لما تحب -->
-<div class="slide"><div class="app" data-app="modakkirati"><div class="mon"><div class="mscreen"><img src="mk.jpg" alt="واجهة تطبيق مذكرتي" loading="lazy"></div><div class="mbase"></div></div><h4>مذكرتي (Modakkirati)</h4><p>استوديو يحوّل المحاضرة (تسجيل صوتي أو PDF) إلى مذكرة عربية منظمة، مع تحرير ومراجعة وتصدير.</p><button type="button" class="go" data-app="modakkirati">تفاصيل</button></div></div><div class="slide"><div class="app" data-app="qamar"><div class="mon"><div class="mscreen"><img src="qamar.jpg" alt="واجهة استوديو قمر 14" loading="lazy"></div><div class="mbase"></div></div><h4>قمر 14 ستوديو (Qamar 14)</h4><p>استوديو سينمائي متكامل بالذكاء الاصطناعي: سرد وتوزيع مشاهد، توليد كادرات، تحريك كاميرا، وتعليق صوتي، من غير موسيقى.</p><button type="button" class="go" data-app="qamar">تفاصيل</button></div></div><div class="slide"><div class="app" data-app="motiongy"><div class="mon"><div class="mscreen"><img src="motiongy.jpg" alt="واجهة أداة موشنجي" loading="lazy"></div><div class="mbase"></div></div><h4>موشنجي (Motiongy)</h4><p>أداة تبني لك برومبت احترافي لفيديو موشن جرافيك من اختياراتك وتفاصيلك، جاهز تلصقه في أي نموذج توليد.</p><button type="button" class="go" data-app="motiongy">تفاصيل</button></div></div></div></div><button class="nav next" aria-label="التالي">‹</button><div class="dots"></div></div></div><div class="tabpanel" id="t-design" role="tabpanel" hidden><div class="sub">تصميمات سوشيال وهوية بصرية</div>
-  <!-- لإضافة تصميم حقيقي: بدّل الـspan اللي جوه الزر بـ: <img src="design-1.jpg" alt="تصميم 1" loading="lazy"><span class="cap">عنوان التصميم</span> -->
-  <div class="dg-masonry">
-    <button class="dg-item" type="button" aria-label="تصميم 1"><span class="dg-ph a45"><i>✦</i><b>تصميم 1</b><span>قريبًا</span></span></button>
-    <button class="dg-item" type="button" aria-label="تصميم 2"><span class="dg-ph a11"><i>✦</i><b>تصميم 2</b><span>قريبًا</span></span></button>
-    <button class="dg-item" type="button" aria-label="تصميم 3"><span class="dg-ph a34"><i>✦</i><b>تصميم 3</b><span>قريبًا</span></span></button>
-    <button class="dg-item" type="button" aria-label="تصميم 4"><span class="dg-ph a43"><i>✦</i><b>تصميم 4</b><span>قريبًا</span></span></button>
-    <button class="dg-item" type="button" aria-label="تصميم 5"><span class="dg-ph a23"><i>✦</i><b>تصميم 5</b><span>قريبًا</span></span></button>
-    <button class="dg-item" type="button" aria-label="تصميم 6"><span class="dg-ph a54"><i>✦</i><b>تصميم 6</b><span>قريبًا</span></span></button>
-  </div></div>
+<div class="slide"><div class="app" data-app="modakkirati"><div class="mon"><div class="mscreen"><img src="mk.jpg" alt="واجهة تطبيق مذكرتي" loading="lazy"></div><div class="mbase"></div></div><h4>مذكرتي (Modakkirati)</h4><p>استوديو يحوّل المحاضرة (تسجيل صوتي أو PDF) إلى مذكرة عربية منظمة، مع تحرير ومراجعة وتصدير.</p><button type="button" class="go" data-app="modakkirati">تفاصيل</button></div></div><div class="slide"><div class="app" data-app="qamar"><div class="mon"><div class="mscreen"><img src="qamar.jpg" alt="واجهة استوديو قمر 14" loading="lazy"></div><div class="mbase"></div></div><h4>قمر 14 ستوديو (Qamar 14)</h4><p>استوديو سينمائي متكامل بالذكاء الاصطناعي: سرد وتوزيع مشاهد، توليد كادرات، تحريك كاميرا، وتعليق صوتي، من غير موسيقى.</p><button type="button" class="go" data-app="qamar">تفاصيل</button></div></div><div class="slide"><div class="app" data-app="motiongy"><div class="mon"><div class="mscreen"><img src="motiongy.jpg" alt="واجهة أداة موشنجي" loading="lazy"></div><div class="mbase"></div></div><h4>موشنجي (Motiongy)</h4><p>أداة تبني لك برومبت احترافي لفيديو موشن جرافيك من اختياراتك وتفاصيلك، جاهز تلصقه في أي نموذج توليد.</p><button type="button" class="go" data-app="motiongy">تفاصيل</button></div></div></div></div><button class="nav next" aria-label="التالي">‹</button><div class="dots"></div></div></div><div class="tabpanel" id="t-design" role="tabpanel" hidden>
+<div class="dg-title"><h2>تصميمات</h2><p>سوشيال وهوية بصرية، مجمّعة حسب العميل</p></div>
+<div class="dg-chips"><a href="#dg-foxawy">فوكساوي</a><a href="#dg-tarwiya">أكاديمية تروية</a><a href="#dg-abuhabiba">أبو حبيبة</a><a href="#dg-teachers">إعلانات مدرسين</a><a href="#dg-cars">تأجير وصيانة سيارات</a><a href="#dg-misc">تصميمات أخرى</a></div>
+<section class="dg-group" id="dg-foxawy">
+<div class="dg-brand"><div class="dg-logo"><img src="designs/foxawy-logo.png" alt="شعار فوكساوي" loading="lazy"></div><div class="dg-bt"><h3>فوكساوي</h3><p>مطعم وجبات سريعة · بوستات سوشيال وعروض ومنيوهات</p></div></div>
+<div class="dg-masonry c3">
+<button class="dg-item" type="button" aria-label="سهران معاك"><img src="designs/d01.jpg" width="1400" height="1400" alt="فوكساوي — سهران معاك" loading="lazy"><span class="cap">سهران معاك · بوست سوشيال</span></button>
+<button class="dg-item" type="button" aria-label="وصّل طلبات"><img src="designs/d02.jpg" width="1400" height="1400" alt="فوكساوي — وصّل طلبات" loading="lazy"><span class="cap">وصّل طلبات · بوست سوشيال</span></button>
+<button class="dg-item" type="button" aria-label="سماش برجر هيطيرك"><img src="designs/d03.jpg" width="1400" height="1400" alt="فوكساوي — سماش برجر هيطيرك" loading="lazy"><span class="cap">سماش برجر هيطيرك · بوست سوشيال</span></button>
+<button class="dg-item" type="button" aria-label="سفرية لذيذة"><img src="designs/d04.jpg" width="1400" height="1400" alt="فوكساوي — سفرية لذيذة" loading="lazy"><span class="cap">سفرية لذيذة · بوست سوشيال</span></button>
+<button class="dg-item" type="button" aria-label="دويتو الحريفة"><img src="designs/d05.jpg" width="1400" height="1400" alt="فوكساوي — دويتو الحريفة" loading="lazy"><span class="cap">دويتو الحريفة · بوست عرض</span></button>
+<button class="dg-item" type="button" aria-label="الناهية"><img src="designs/d06.jpg" width="1400" height="1400" alt="فوكساوي — الناهية" loading="lazy"><span class="cap">الناهية · بوست سوشيال</span></button>
+<button class="dg-item" type="button" aria-label="كنز القرمشة"><img src="designs/d07.jpg" width="1400" height="1400" alt="فوكساوي — كنز القرمشة" loading="lazy"><span class="cap">كنز القرمشة · بوست سوشيال</span></button>
+<button class="dg-item" type="button" aria-label="السوبر دويتو"><img src="designs/d08.jpg" width="1400" height="1400" alt="فوكساوي — السوبر دويتو" loading="lazy"><span class="cap">السوبر دويتو · بوست عرض</span></button>
+<button class="dg-item" type="button" aria-label="سندويتش الدولي"><img src="designs/d09.jpg" width="1400" height="1400" alt="فوكساوي — سندويتش الدولي" loading="lazy"><span class="cap">سندويتش الدولي · بوست عرض</span></button>
+<button class="dg-item" type="button" aria-label="مهرجان بطاطس"><img src="designs/d10.jpg" width="1400" height="1400" alt="فوكساوي — مهرجان بطاطس" loading="lazy"><span class="cap">مهرجان بطاطس · بوست سوشيال</span></button>
+</div>
+<div class="dg-masonry c2w">
+<button class="dg-item" type="button" aria-label="عروض فوكساوي"><img src="designs/d11.jpg" width="1400" height="1022" alt="فوكساوي — عروض فوكساوي" loading="lazy"><span class="cap">عروض فوكساوي · منيو</span></button>
+<button class="dg-item" type="button" aria-label="منيو فوكساوي"><img src="designs/d12.jpg" width="1400" height="1022" alt="فوكساوي — منيو فوكساوي" loading="lazy"><span class="cap">منيو فوكساوي · منيو</span></button>
+</div>
+<div class="dg-masonry c1w">
+<button class="dg-item" type="button" aria-label="غلاف الصفحة"><img src="designs/d13.jpg" width="1400" height="518" alt="فوكساوي — غلاف الصفحة" loading="lazy"><span class="cap">غلاف الصفحة · غلاف</span></button>
+</div></section>
+<section class="dg-group" id="dg-tarwiya">
+<div class="dg-brand"><div class="dg-logo"><img src="designs/tarwiya-logo.png" alt="شعار أكاديمية تروية" loading="lazy"></div><div class="dg-bt"><h3>أكاديمية تروية</h3><p>أكاديمية لتحفيظ القرآن الكريم · بوستات سوشيال</p></div></div>
+<div class="dg-masonry c3">
+<button class="dg-item" type="button" aria-label="هنسهل على ابنك حفظ القرآن"><img src="designs/d14.jpg" width="800" height="800" alt="أكاديمية تروية — هنسهل على ابنك حفظ القرآن" loading="lazy"><span class="cap">هنسهل على ابنك حفظ القرآن · بوست</span></button>
+<button class="dg-item" type="button" aria-label="مستقبل طفلك يبدأ بآية"><img src="designs/d15.jpg" width="800" height="800" alt="أكاديمية تروية — مستقبل طفلك يبدأ بآية" loading="lazy"><span class="cap">مستقبل طفلك يبدأ بآية · بوست</span></button>
+<button class="dg-item" type="button" aria-label="مسابقة تراتيل رمضان"><img src="designs/d16.jpg" width="800" height="800" alt="أكاديمية تروية — مسابقة تراتيل رمضان" loading="lazy"><span class="cap">مسابقة تراتيل رمضان · بوست</span></button>
+<button class="dg-item" type="button" aria-label="ترقبوا أسئلة أفضل متدبّر"><img src="designs/d17.jpg" width="800" height="800" alt="أكاديمية تروية — ترقبوا أسئلة أفضل متدبّر" loading="lazy"><span class="cap">ترقبوا أسئلة أفضل متدبّر · بوست</span></button>
+<button class="dg-item" type="button" aria-label="ما تحفظش لوحدك"><img src="designs/d18.jpg" width="800" height="800" alt="أكاديمية تروية — ما تحفظش لوحدك" loading="lazy"><span class="cap">ما تحفظش لوحدك · بوست</span></button>
+<button class="dg-item" type="button" aria-label="عيد فطر سعيد"><img src="designs/d19.jpg" width="800" height="800" alt="أكاديمية تروية — عيد فطر سعيد" loading="lazy"><span class="cap">عيد فطر سعيد · تهنئة</span></button>
+</div></section>
+<section class="dg-group" id="dg-abuhabiba">
+<div class="dg-brand"><div class="dg-logo"><img src="designs/abuhabiba-logo.png" alt="شعار أبو حبيبة" loading="lazy"></div><div class="dg-bt"><h3>أبو حبيبة</h3><p>مشويات ومحاشي · هوية بصرية ومنيو</p></div></div>
+<div class="dg-masonry c2">
+<button class="dg-item" type="button" aria-label="الهوية البصرية"><img src="designs/d20.jpg" width="565" height="799" alt="أبو حبيبة — الهوية البصرية" loading="lazy"><span class="cap">الهوية البصرية · هوية</span></button>
+<button class="dg-item" type="button" aria-label="منيو المشويات"><img src="designs/d21.jpg" width="450" height="800" alt="أبو حبيبة — منيو المشويات" loading="lazy"><span class="cap">منيو المشويات · منيو</span></button>
+</div></section>
+<section class="dg-group" id="dg-teachers">
+<div class="dg-head"><h3>إعلانات مدرسين</h3><p>إعلانات دروس: محمود فتحي (كيمياء) وخالد أيمن (رياضيات)</p></div>
+<div class="dg-masonry c3">
+<button class="dg-item" type="button" aria-label="خايف من الكيمياء؟"><img src="designs/d22.jpg" width="1024" height="1024" alt="إعلانات مدرسين — خايف من الكيمياء؟" loading="lazy"><span class="cap">خايف من الكيمياء؟ · محمود فتحي</span></button>
+<button class="dg-item" type="button" aria-label="الكيمياء في ملعبنا"><img src="designs/d23.jpg" width="1254" height="1254" alt="إعلانات مدرسين — الكيمياء في ملعبنا" loading="lazy"><span class="cap">الكيمياء في ملعبنا · محمود فتحي</span></button>
+<button class="dg-item" type="button" aria-label="حجز مادة الرياضيات"><img src="designs/d24.jpg" width="800" height="800" alt="إعلانات مدرسين — حجز مادة الرياضيات" loading="lazy"><span class="cap">حجز مادة الرياضيات · خالد أيمن</span></button>
+</div>
+<div class="dg-masonry c2w">
+<button class="dg-item" type="button" aria-label="غلاف إعلاني"><img src="designs/d25.jpg" width="1400" height="502" alt="إعلانات مدرسين — غلاف إعلاني" loading="lazy"><span class="cap">غلاف إعلاني · محمود فتحي</span></button>
+<button class="dg-item" type="button" aria-label="غلاف إعلاني"><img src="designs/d26.jpg" width="1400" height="518" alt="إعلانات مدرسين — غلاف إعلاني" loading="lazy"><span class="cap">غلاف إعلاني · محمود فتحي</span></button>
+</div></section>
+<section class="dg-group" id="dg-cars">
+<div class="dg-head"><h3>تأجير وصيانة سيارات</h3><p>إعلانات لشركات سيارات</p></div>
+<div class="dg-masonry c2">
+<button class="dg-item" type="button" aria-label="عقود سنوية — Capri"><img src="designs/d27.jpg" width="1120" height="1400" alt="تأجير وصيانة سيارات — عقود سنوية — Capri" loading="lazy"><span class="cap">عقود سنوية — Capri · بوست</span></button>
+<button class="dg-item" type="button" aria-label="العقد 28 شهر — 4Rent"><img src="designs/d28.jpg" width="1120" height="1400" alt="تأجير وصيانة سيارات — العقد 28 شهر — 4Rent" loading="lazy"><span class="cap">العقد 28 شهر — 4Rent · بوست</span></button>
+<button class="dg-item" type="button" aria-label="رحلاتكم أوسع وأريح — AutoCar"><img src="designs/d29.jpg" width="1120" height="1400" alt="تأجير وصيانة سيارات — رحلاتكم أوسع وأريح — AutoCar" loading="lazy"><span class="cap">رحلاتكم أوسع وأريح — AutoCar · بوست</span></button>
+<button class="dg-item" type="button" aria-label="معنا سيارتك بأمان — AutoCar"><img src="designs/d30.jpg" width="1120" height="1400" alt="تأجير وصيانة سيارات — معنا سيارتك بأمان — AutoCar" loading="lazy"><span class="cap">معنا سيارتك بأمان — AutoCar · بوست</span></button>
+</div></section>
+<section class="dg-group" id="dg-misc">
+<div class="dg-head"><h3>تصميمات أخرى</h3><p>بوستات لعملاء متنوعين</p></div>
+<div class="dg-masonry c3">
+<button class="dg-item" type="button" aria-label="يلا نصيف في مطروح"><img src="designs/d31.jpg" width="800" height="800" alt="تصميمات أخرى — يلا نصيف في مطروح" loading="lazy"><span class="cap">يلا نصيف في مطروح · بوست</span></button>
+<button class="dg-item" type="button" aria-label="تهادوا تحابوا — Bebo Candles"><img src="designs/d32.jpg" width="1120" height="1400" alt="تصميمات أخرى — تهادوا تحابوا — Bebo Candles" loading="lazy"><span class="cap">تهادوا تحابوا — Bebo Candles · بوست</span></button>
+<button class="dg-item" type="button" aria-label="افصلي عن العالم — Bebo Candles"><img src="designs/d33.jpg" width="1120" height="1400" alt="تصميمات أخرى — افصلي عن العالم — Bebo Candles" loading="lazy"><span class="cap">افصلي عن العالم — Bebo Candles · بوست</span></button>
+<button class="dg-item" type="button" aria-label="افتتاح Private Gym"><img src="designs/d34.jpg" width="1120" height="1400" alt="تصميمات أخرى — افتتاح Private Gym" loading="lazy"><span class="cap">افتتاح Private Gym · بوست</span></button>
+<button class="dg-item" type="button" aria-label="يومك الحلو — فطيرة"><img src="designs/d35.jpg" width="1120" height="1400" alt="تصميمات أخرى — يومك الحلو — فطيرة" loading="lazy"><span class="cap">يومك الحلو — فطيرة · بوست</span></button>
+</div></section>
+</div>
   </div>
 <div class="other-aspects" id="other-aspects">
   <h3>أعمال بمقاسات تانية</h3>
@@ -893,13 +983,13 @@ if(wrap&&stage){
 <div id="dg-lb" aria-hidden="true" role="dialog" aria-modal="true" aria-label="معاينة التصميم">
   <button type="button" class="dg-x" aria-label="إغلاق">✕</button>
   <button type="button" class="dg-nav dg-prev" aria-label="السابق">›</button>
-  <img alt="">
+  <img alt=""><div id="dg-cap"></div>
   <button type="button" class="dg-nav dg-next" aria-label="التالي">‹</button>
 </div>
 <script>(function(){var LB=document.getElementById("dg-lb"),IM=LB.querySelector("img"),list=[],idx=0;
 var items=[].slice.call(document.querySelectorAll(".dg-item"));
 function withSrc(){return items.filter(function(it){return it.querySelector("img[src]")})}
-function show(n){if(!list.length)return;idx=(n%list.length+list.length)%list.length;var im=list[idx].querySelector("img");IM.src=im.src;IM.alt=im.alt||""}
+function show(n){if(!list.length)return;idx=(n%list.length+list.length)%list.length;var im=list[idx].querySelector("img");IM.src=im.src;IM.alt=im.alt||"";var c=list[idx].querySelector(".cap");document.getElementById("dg-cap").textContent=c?c.textContent:""}
 function open(it){list=withSrc();var k=list.indexOf(it);if(k<0)return;LB.classList.add("open");LB.setAttribute("aria-hidden","false");show(k)}
 function close(){LB.classList.remove("open");LB.setAttribute("aria-hidden","true");IM.removeAttribute("src")}
 items.forEach(function(it){it.addEventListener("click",function(){open(it)})});
