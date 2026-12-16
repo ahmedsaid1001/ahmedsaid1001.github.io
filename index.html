@@ -451,6 +451,21 @@ body{background:var(--navy-dark) url("data:image/svg+xml,%3Csvg xmlns='http://ww
 
 :root{--gp:var(--gold-pale)}
 .oa-archive{text-align:center;margin-top:34px}
+.oa-toggle{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin:4px auto 0;padding:15px 36px;border-radius:999px;border:1.5px solid rgba(242,219,123,.65);background:linear-gradient(180deg,rgba(242,219,123,.18),rgba(242,219,123,.06));color:var(--gold-pale);font-family:'IBM Plex Sans Arabic',sans-serif;font-size:16px;font-weight:700;cursor:pointer;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.oa-toggle:hover{background:rgba(242,219,123,.24);border-color:var(--gold);transform:translateY(-2px)}
+.oa-collapse{margin-top:28px}
+.oa-collapse[hidden]{display:none}
+.oa-open{display:block;width:100%;margin-top:14px;padding:12px 16px;border-radius:10px;border:1.5px solid rgba(242,219,123,.55);background:rgba(242,219,123,.1);color:var(--gold-pale);font-family:'IBM Plex Sans Arabic',sans-serif;font-size:14.5px;font-weight:700;cursor:pointer;transition:background .2s ease,border-color .2s ease}
+.oa-open:hover{background:rgba(242,219,123,.22);border-color:var(--gold)}
+.oa-modal{position:fixed;inset:0;z-index:300;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(3,7,15,.95)}
+.oa-modal.on{display:flex}
+.oa-modal-frame{position:relative;background:#000;border-radius:14px;overflow:hidden;border:1px solid rgba(242,219,123,.35);box-shadow:0 30px 90px rgba(0,0,0,.7)}
+.oa-modal.r169 .oa-modal-frame{width:min(94vw,calc(84vh*16/9));aspect-ratio:16/9}
+.oa-modal.r11 .oa-modal-frame{width:min(94vw,84vh);aspect-ratio:1/1}
+.oa-modal-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.oa-modal-x{position:absolute;top:14px;left:14px;z-index:2;width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(242,219,123,.65);background:rgba(6,12,24,.88);color:var(--gold-pale);font-size:19px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.oa-modal-x:hover{background:rgba(242,219,123,.28)}
+@media(max-width:640px){.oa-toggle{width:100%;font-size:15px;padding:15px 18px}.oa-modal{padding:10px}.oa-modal.r169 .oa-modal-frame{width:100%}.oa-modal.r11 .oa-modal-frame{width:min(100%,78vh)}}
 .cv .cv-card{max-width:1060px;margin-left:auto;margin-right:auto}
 </style>
 
@@ -726,10 +741,15 @@ body{background:var(--navy-dark) url("data:image/svg+xml,%3Csvg xmlns='http://ww
 <div class="other-aspects" id="other-aspects">
   <h3>أعمال بمقاسات تانية</h3>
   <div class="sub">فيديوهات أفقية ومربعة، كل واحد بمقاسه الأصلي ومنفصل عن مجموعة الريلز</div>
-  <div class="oa-grid"><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/1WELwvpmHeI5Y1rPLgHz1Lw0vhflCQWzz/preview" title="موشن جرافيك — لغز الاستجابة للدواء" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>موشن جرافيك — لغز الاستجابة للدواء</h4><p>شرح موشن بالعربي لفكرة الاستجابة الدوائية والطب الشخصي.</p></div></div><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/13pdqhwtP9oni3ig4DQYk2q3fS52YdFyb/preview" title="Pharmacogenomics — English" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>Pharmacogenomics — English</h4><p>النسخة الإنجليزية من نفس الشرح العلمي.</p></div></div><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/13hnonlFMxto02dG_Po6tVk_6RjgQv2nQ/preview" title="إعلان Auto Car كامل" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>إعلان Auto Car كامل</h4><p>إعلان سيارة بمشاهد خارجية وقطع قريبة.</p></div></div><div class="oa-card"><div class="oa-frame r11"><iframe data-src="https://drive.google.com/file/d/1AmmDisxaRrF84-0qBQYRB8mE6hLjpboM/preview" title="إعلان أوتو كار — نسخة مربعة" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>إعلان أوتو كار — نسخة مربعة</h4><p>نسخة مربعة من إعلان أوتو كار، تصلح لإنستجرام.</p></div></div><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/1wNbzj5lMM6DnJ8rzqg25JFQ_0jXsqOy4/preview" title="فيديو إنجلشاوي" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>فيديو إنجلشاوي</h4><p>مشهد أنيميشن لفصل دراسي وشخصية طفل، لمشروع إنجلشاوي.</p></div></div><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/1nVrdlKYSOxlkSIsAuV15g-MT2yyT1VYP/preview" title="إعلان فطيرة أون لاين" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>إعلان فطيرة أون لاين</h4><p>إعلان طعام لمشروع فطيرة، لقطة طاولة في حديقة.</p></div></div><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/10k89ZJBc9BipMf5C8ABtjMsKsmtOeZ_j/preview" title="مشهد جوي — مبنى" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>مشهد جوي — مبنى</h4><p>لقطة جوية لمقر شركة مع مؤثرات حركة.</p></div></div><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/1EaH_rkaEtieblvOnoPycjVWCq4MK9bvb/preview" title="مشهد أنيميشن — طالب بالليل" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>مشهد أنيميشن — طالب بالليل</h4><p>مشهد أنيميشن هادي لطالب بيذاكر بالليل.</p></div></div></div>
+  <button class="oa-toggle" id="oaToggle" type="button" aria-expanded="false" aria-controls="oaCollapse">شوف الأعمال (٨) ▾</button>
+  <div class="oa-collapse" id="oaCollapse" hidden><div class="oa-grid"><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/1WELwvpmHeI5Y1rPLgHz1Lw0vhflCQWzz/preview" title="موشن جرافيك — لغز الاستجابة للدواء" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>موشن جرافيك — لغز الاستجابة للدواء</h4><p>شرح موشن بالعربي لفكرة الاستجابة الدوائية والطب الشخصي.</p></div></div><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/13pdqhwtP9oni3ig4DQYk2q3fS52YdFyb/preview" title="Pharmacogenomics — English" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>Pharmacogenomics — English</h4><p>النسخة الإنجليزية من نفس الشرح العلمي.</p></div></div><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/13hnonlFMxto02dG_Po6tVk_6RjgQv2nQ/preview" title="إعلان Auto Car كامل" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>إعلان Auto Car كامل</h4><p>إعلان سيارة بمشاهد خارجية وقطع قريبة.</p></div></div><div class="oa-card"><div class="oa-frame r11"><iframe data-src="https://drive.google.com/file/d/1AmmDisxaRrF84-0qBQYRB8mE6hLjpboM/preview" title="إعلان أوتو كار — نسخة مربعة" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>إعلان أوتو كار — نسخة مربعة</h4><p>نسخة مربعة من إعلان أوتو كار، تصلح لإنستجرام.</p></div></div><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/1wNbzj5lMM6DnJ8rzqg25JFQ_0jXsqOy4/preview" title="فيديو إنجلشاوي" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>فيديو إنجلشاوي</h4><p>مشهد أنيميشن لفصل دراسي وشخصية طفل، لمشروع إنجلشاوي.</p></div></div><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/1nVrdlKYSOxlkSIsAuV15g-MT2yyT1VYP/preview" title="إعلان فطيرة أون لاين" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>إعلان فطيرة أون لاين</h4><p>إعلان طعام لمشروع فطيرة، لقطة طاولة في حديقة.</p></div></div><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/10k89ZJBc9BipMf5C8ABtjMsKsmtOeZ_j/preview" title="مشهد جوي — مبنى" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>مشهد جوي — مبنى</h4><p>لقطة جوية لمقر شركة مع مؤثرات حركة.</p></div></div><div class="oa-card"><div class="oa-frame r169"><iframe data-src="https://drive.google.com/file/d/1EaH_rkaEtieblvOnoPycjVWCq4MK9bvb/preview" title="مشهد أنيميشن — طالب بالليل" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div><div class="oa-body"><h4>مشهد أنيميشن — طالب بالليل</h4><p>مشهد أنيميشن هادي لطالب بيذاكر بالليل.</p></div></div></div></div>
 </div>
 
   <div class="oa-archive"><a class="btn btn-line" href="https://ahmedsaid1001p.my.canva.site/" target="_blank" rel="noopener">أرشيف أعمالي القديم على Canva ↗</a></div>
+<div class="oa-modal" id="oaModal" role="dialog" aria-modal="true" aria-label="مشاهدة الفيديو" aria-hidden="true">
+  <button class="oa-modal-x" id="oaModalX" type="button" aria-label="إغلاق الفيديو">✕</button>
+  <div class="oa-modal-frame" id="oaModalFrame"></div>
+</div>
 </section>
 
 <section class="statement" id="statement">
@@ -1087,6 +1107,57 @@ document.addEventListener("keydown",function(e){if(!LB.classList.contains("open"
   else if(hero){ var mo=new MutationObserver(function(){ if(hero.classList.contains('ready')){mo.disconnect();run();} });
     mo.observe(hero,{attributes:true,attributeFilter:['class']}); }
   else run();
+})();</script>
+<script>(function(){
+  var modal=document.getElementById("oaModal"), frame=document.getElementById("oaModalFrame"), xBtn=document.getElementById("oaModalX");
+  if(!modal) return;
+  function openOA(src,ratio){
+    if(!src) return;
+    modal.className="oa-modal on "+(ratio==="r11"?"r11":"r169");
+    frame.innerHTML='<iframe src="'+src+'" title="فيديو" allow="autoplay; fullscreen; encrypted-media" allowfullscreen loading="lazy"></iframe>';
+    modal.setAttribute("aria-hidden","false");
+  }
+  function closeOA(){
+    modal.className="oa-modal";
+    frame.innerHTML="";
+    modal.setAttribute("aria-hidden","true");
+  }
+  window.openOA=openOA; window.closeOA=closeOA;
+  xBtn.addEventListener("click",closeOA);
+  modal.addEventListener("click",function(e){if(e.target===modal)closeOA()});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&modal.classList.contains("on"))closeOA()},true);
+
+  var tg=document.getElementById("oaToggle"), col=document.getElementById("oaCollapse");
+  if(tg&&col){
+    tg.addEventListener("click",function(){
+      if(col.hasAttribute("hidden")){
+        col.removeAttribute("hidden");
+        tg.textContent="اقفل الأعمال ▴";
+        tg.setAttribute("aria-expanded","true");
+        col.querySelectorAll("iframe[data-src]").forEach(function(f){f.src=f.getAttribute("data-src");f.removeAttribute("data-src")});
+      }else{
+        col.setAttribute("hidden","");
+        tg.textContent="شوف الأعمال (٨) ▾";
+        tg.setAttribute("aria-expanded","false");
+      }
+    });
+  }
+
+  document.querySelectorAll("#other-aspects .oa-card").forEach(function(card){
+    var fr=card.querySelector(".oa-frame"), f=card.querySelector("iframe"); if(!fr||!f) return;
+    var ratio=fr.classList.contains("r11")?"r11":"r169";
+    var b=document.createElement("button");
+    b.type="button"; b.className="oa-open"; b.textContent="شوف الفيديو بحجم كبير ↗";
+    b.addEventListener("click",function(e){
+      e.preventDefault(); e.stopPropagation();
+      openOA(f.getAttribute("src")||f.getAttribute("data-src"), ratio);
+    });
+    var body=card.querySelector(".oa-body"); if(body) body.appendChild(b);
+    fr.addEventListener("click",function(e){
+      e.preventDefault(); e.stopPropagation();
+      openOA(f.getAttribute("src")||f.getAttribute("data-src"), ratio);
+    },true);
+  });
 })();</script>
 </body>
 </html>
